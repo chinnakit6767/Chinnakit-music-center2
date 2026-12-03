@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Chinnakit Music Center | จองห้องซ้อมดนตรี</title>
+<style>
+:root{--bg:#090909;--panel:#171717;--red:#e50920;--red2:#ff263d;--muted:#bdbdbd;--line:#343434;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0b0d;color:var(--white);font-family:Tahoma,"Noto Sans Thai",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#080808ed;backdrop-filter:blur(12px);border-bottom:1px solid #292929}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:22px;font-weight:900;letter-spacing:1px}.brand span{color:var(--red2)}.brand small{display:block;font-size:10px;letter-spacing:4px;color:#aaa;line-height:1}
+nav{display:flex;gap:24px;font-size:14px;color:#ddd}nav a:hover{color:#ff4255}.navbtn,.btn{border:0;border-radius:999px;background:var(--red);color:white;padding:11px 22px;font-weight:700;cursor:pointer;display:inline-block;transition:.2s}.navbtn:hover,.btn:hover{background:#ff3047;transform:translateY(-1px)}.btn.dark{background:#252525;border:1px solid #555}.btn.outline{background:transparent;border:1px solid #777}
+.hero{padding:48px 0 54px;background:radial-gradient(ellipse at 75% 20%,#531019 0,transparent 45%),linear-gradient(125deg,#090909 45%,#1a080b)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:36px}.eyebrow{color:#ff5061;font-weight:700;letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:12px 0}.hero h1 span{color:var(--red2)}.hero p{color:#d2d2d2;max-width:560px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.poster{width:100%;border-radius:18px;border:1px solid #5d3035;box-shadow:0 20px 55px #000a;display:block}
+section{padding:58px 0}.section-head{text-align:center;margin-bottom:30px}.section-head .kicker{color:#ff5061;font-size:12px;letter-spacing:3px;font-weight:bold}.section-head h2{font-size:clamp(25px,4vw,36px);margin:5px 0}.section-head p{color:var(--muted);margin:0}
+.rules{background:#111}.rule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.rule{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:16px}.rule .symbol{font-size:28px}.rule h3{margin:8px 0 4px;font-size:17px}.rule p{margin:0;color:#bbb;font-size:14px}
+.rooms{background:#0b0b0d}.room-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.room{border:1px solid #383838;border-radius:18px;background:linear-gradient(145deg,#1c1c1c,#101010);padding:24px;display:flex;align-items:center;justify-content:space-between;gap:15px}.room h3{margin:0 0 4px}.room p{margin:0;color:#aaa;font-size:14px}.room-icon{width:58px;height:58px;border-radius:16px;background:#351017;display:grid;place-items:center;font-size:28px;flex:none}.room .btn{white-space:nowrap}
+.booking{background:linear-gradient(135deg,#1b080b,#111)}.booking-card{max-width:760px;margin:auto;background:#151515;border:1px solid #4a252a;border-radius:20px;padding:28px;box-shadow:0 15px 45px #0007}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{display:block;font-size:14px;color:#ddd;margin-bottom:6px}input,select,textarea{width:100%;padding:12px 13px;border-radius:10px;border:1px solid #444;background:#0c0c0c;color:white;font:inherit}input:focus,select:focus,textarea:focus{outline:2px solid #a91c2b;border-color:#e50920}.full{grid-column:1/-1}.hint{font-size:12px;color:#aaa;margin-top:6px}.result{display:none;margin-top:20px;padding:18px;border-radius:12px;background:#10251a;border:1px solid #326744;color:#d8ffe3}.result.show{display:block}.result strong{color:#fff}
+.announcement{background:#101010}.announce-box{border:1px solid #3d3d3d;border-radius:16px;padding:22px;text-align:center;background:linear-gradient(110deg,#191919,#260b10)}.announce-box strong{color:#ff5263}.announce-box p{color:#ccc;margin:5px 0}
+footer{border-top:1px solid #333;background:#050505;padding:28px 0;color:#aaa;font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot strong{color:#fff}
+@media(max-width:760px){nav{display:none}.hero-grid{grid-template-columns:1fr}.hero{padding-top:35px}.poster{max-width:540px;margin:auto}.rule-grid{grid-template-columns:1fr}.room-grid{grid-template-columns:1fr}.room{align-items:flex-start;flex-wrap:wrap}.booking-card{padding:19px}form{grid-template-columns:1fr}.full{grid-column:auto}.nav{height:64px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><span>CHINNAKIT</span> MUSIC CENTER<small>REHEARSAL • RENTAL • MUSIC</small></a>
+  <nav><a href="#rules">ข้อควรปฏิบัติ</a><a href="#rooms">ห้องซ้อม</a><a href="#booking">จองห้อง</a><a href="#contact">ติดต่อ</a></nav>
+  <a class="navbtn" href="#booking">จองห้องซ้อม</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">YOUR MUSIC • YOUR SPACE</div>
+    <h1>ซ้อมได้ เล่นได้<br><span>ดนตรีคือชีวิต</span></h1>
+    <p>Chinnakit Music Center — ห้องซ้อมดนตรี พร้อมบริการจำหน่ายและให้เช่าเครื่องดนตรี สำหรับนักเรียน นักศึกษา วงดนตรี และผู้ที่รักเสียงเพลง</p>
+    <div class="hero-actions"><a class="btn" href="#booking">เริ่มจองห้องซ้อม</a><a class="btn dark" href="#rooms">ดูบริการของเรา</a></div>
+  </div>
+  <div><img class="poster" src="assets/chinnakit-poster.webp" alt="โปสเตอร์ Chinnakit Music Center"></div>
+</div></section>
+
+<section class="rules" id="rules"><div class="wrap">
+  <div class="section-head"><div class="kicker">HOUSE GUIDELINES</div><h2>ข้อควรปฏิบัติในการใช้ห้อง</h2><p>ร่วมกันดูแลอุปกรณ์และพื้นที่ เพื่อให้ทุกคนได้ใช้ห้องซ้อมอย่างมีความสุข</p></div>
+  <div class="rule-grid">
+    <article class="rule"><div class="symbol">🚫🥤</div><h3>งดอาหารและเครื่องดื่ม</h3><p>เพื่อป้องกันความเสียหายและรักษาความสะอาดภายในห้องซ้อม</p></article>
+    <article class="rule"><div class="symbol">🎛️</div><h3>ใช้อุปกรณ์อย่างระมัดระวัง</h3><p>ใช้งานเครื่องดนตรีและอุปกรณ์ต่าง ๆ ตามความเหมาะสม</p></article>
+    <article class="rule"><div class="symbol">🧹</div><h3>ช่วยกันรักษาความสะอาด</h3><p>จัดเก็บอุปกรณ์และเก็บพื้นที่ให้เรียบร้อยหลังใช้บริการ</p></article>
+  </div>
+</div></section>
+
+<section class="rooms" id="rooms"><div class="wrap">
+  <div class="section-head"><div class="kicker">OUR SERVICES</div><h2>ห้องซ้อมและบริการ</h2><p>เลือกบริการที่ต้องการ แล้วกรอกแบบฟอร์มเพื่อส่งคำขอจอง</p></div>
+  <div class="room-grid">
+    <article class="room"><div style="display:flex;gap:15px;align-items:center"><div class="room-icon">🥁</div><div><h3>ห้องซ้อมดนตรี</h3><p>พื้นที่สำหรับฝึกซ้อมและเล่นดนตรี</p></div></div><a class="btn" href="#booking" data-service="ห้องซ้อมดนตรี">จองห้อง</a></article>
+    <article class="room"><div style="display:flex;gap:15px;align-items:center"><div class="room-icon">🎸</div><div><h3>จำหน่ายเครื่องดนตรี</h3><p>สอบถามสินค้าและอุปกรณ์ดนตรี</p></div></div><a class="btn dark" href="#booking" data-service="สอบถามจำหน่ายเครื่องดนตรี">สอบถาม</a></article>
+    <article class="room"><div style="display:flex;gap:15px;align-items:center"><div class="room-icon">🎹</div><div><h3>ให้เช่าเครื่องดนตรี</h3><p>สอบถามเครื่องดนตรีที่ต้องการเช่า</p></div></div><a class="btn dark" href="#booking" data-service="สอบถามเช่าเครื่องดนตรี">สอบถาม</a></article>
+    <article class="room"><div style="display:flex;gap:15px;align-items:center"><div class="room-icon">🎤</div><div><h3>สอบถามข้อมูลเพิ่มเติม</h3><p>ติดต่อเพื่อสอบถามรายละเอียดบริการ</p></div></div><a class="btn outline" href="#contact">ติดต่อเรา</a></article>
+  </div>
+</div></section>
+
+<section class="booking" id="booking"><div class="wrap">
+  <div class="section-head"><div class="kicker">BOOKING REQUEST</div><h2>ส่งคำขอจอง / สอบถามบริการ</h2><p>กรอกข้อมูลให้ครบถ้วน ระบบตัวอย่างนี้จะแสดงสรุปคำขอให้ตรวจสอบ</p></div>
+  <div class="booking-card">
+    <form id="bookingForm">
+      <div class="full"><label for="service">บริการที่ต้องการ</label><select id="service" required><option value="ห้องซ้อมดนตรี">จองห้องซ้อมดนตรี</option><option value="สอบถามจำหน่ายเครื่องดนตรี">สอบถามจำหน่ายเครื่องดนตรี</option><option value="สอบถามเช่าเครื่องดนตรี">สอบถามเช่าเครื่องดนตรี</option></select></div>
+      <div><label for="name">ชื่อผู้ติดต่อ</label><input id="name" required placeholder="กรอกชื่อ-นามสกุล"></div>
+      <div><label for="phone">เบอร์โทรศัพท์</label><input id="phone" type="tel" required placeholder="กรอกเบอร์โทรศัพท์"></div>
+      <div><label for="date">วันที่ต้องการ</label><input id="date" type="date" required></div>
+      <div><label for="time">เวลาเริ่มต้น</label><input id="time" type="time" required></div>
+      <div><label for="duration">ระยะเวลา</label><select id="duration"><option>1 ชั่วโมง</option><option>2 ชั่วโมง</option><option>3 ชั่วโมง</option><option>4 ชั่วโมง</option></select></div>
+      <div><label for="people">จำนวนผู้ใช้บริการ</label><input id="people" type="number" min="1" max="30" value="1"></div>
+      <div class="full"><label for="note">รายละเอียดเพิ่มเติม</label><textarea id="note" rows="3" placeholder="เช่น เครื่องดนตรีที่ต้องการ หรือรายละเอียดอื่น ๆ"></textarea></div>
+      <div class="full"><button class="btn" type="submit">ตรวจสอบข้อมูลคำขอ</button><p class="hint">หมายเหตุ: นี่เป็นเว็บไซต์ต้นแบบ ยังไม่ได้เชื่อมต่อระบบตรวจสอบห้องว่างหรือบันทึกการจองจริง</p></div>
+    </form>
+    <div class="result" id="result" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="announcement"><div class="wrap"><div class="announce-box"><div class="eyebrow">CHINNAKIT MUSIC CENTER</div><h2>พื้นที่ของคนรักดนตรี</h2><p>ฝึกซ้อม • สร้างสรรค์ • เติบโตไปกับเสียงเพลง</p><strong>“ดนตรีคือชีวิต”</strong></div></div></section>
+</main>
+<footer id="contact"><div class="wrap foot"><div><strong>CHINNAKIT MUSIC CENTER</strong><br>ห้องซ้อมดนตรี • จำหน่ายและให้เช่าเครื่องดนตรี</div><div>สถานที่: ตัวเมืองสุรินทร์<br>ช่องทางติดต่อ: เพิ่มเบอร์โทร / LINE / Facebook ของร้านที่นี่</div><div>เว็บไซต์ต้นแบบสำหรับนำไปพัฒนาต่อ</div></div></footer>
+
+<script>
+const dateInput=document.getElementById('date');
+const today=new Date(); const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+dateInput.min=localDate;
+document.querySelectorAll('[data-service]').forEach(link=>link.addEventListener('click',()=>{document.getElementById('service').value=link.dataset.service;}));
+document.getElementById('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const val=id=>document.getElementById(id).value;
+ const result=document.getElementById('result');
+ const details=[
+  '<strong>สรุปคำขอของคุณ</strong>',
+  'บริการ: '+val('service'),
+  'ชื่อผู้ติดต่อ: '+val('name'),
+  'เบอร์โทร: '+val('phone'),
+  'วันที่: '+val('date')+' เวลา '+val('time'),
+  'ระยะเวลา: '+val('duration')+' • จำนวนผู้ใช้บริการ: '+val('people')+' คน',
+  'รายละเอียด: '+(val('note')||'ไม่มี')
+ ];
+ result.innerHTML=details.map((x,i)=>i===0?'<div>'+x+'</div>':'<div>'+x.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')+'</div>').join('');
+ result.classList.add('show');
+ result.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+</script>
+</body></html>
